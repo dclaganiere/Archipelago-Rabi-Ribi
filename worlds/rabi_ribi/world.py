@@ -28,6 +28,7 @@ class RabiRibiWorld(RabiRibiUTWorld):
     """
 
     game: ClassVar[str] = GAME_NAME
+    settings_key: ClassVar[str] = "rabi_ribi_options" # pyright: ignore[reportIncompatibleVariableOverride]
     settings: ClassVar[RabiRibiSettings] # pyright: ignore[reportIncompatibleVariableOverride]
     web: ClassVar[WebWorld] = RabiRibiWeb()
     base_id: int = BASE_ID

@@ -1,4 +1,4 @@
-from settings import Group, FilePath, UserFolderPath
+from settings import Group, OptionalUserFilePath, UserFolderPath
 
 class RabiRibiSettings(Group):
     class GameInstallationPath(UserFolderPath):
@@ -7,12 +7,11 @@ class RabiRibiSettings(Group):
         """
         description = "Rabi-Ribi Installation Path"
 
-    class UTPackPath(FilePath):
+    class UTPackPath(OptionalUserFilePath):
         """
         The Poptracker pack for Rabi-Ribi.
         """
         description = "Rabi-Ribi Poptracker Path"
-        required = False
 
     game_installation_path: GameInstallationPath = GameInstallationPath("C:/Program Files (x86)/Steam/steamapps/common/Rabi-Ribi")
     ut_pack_path : UTPackPath | str = UTPackPath()
